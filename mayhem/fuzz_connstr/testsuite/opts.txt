@@ -1,0 +1,1 @@
+db=:memory: timeout=5 synchronous=off foreign_keys=on

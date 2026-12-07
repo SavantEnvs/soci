@@ -1,0 +1,9 @@
+project: savantenvs/soci
+target: fuzz_into
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_into/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_into
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,1 @@
+dbname="my db" readonly=0 vfs=unix shared_cache=1 nocreate=0

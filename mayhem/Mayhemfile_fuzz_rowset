@@ -1,0 +1,9 @@
+project: savantenvs/soci
+target: fuzz_rowset
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rowset/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_rowset
+    libfuzzer: true
+    timeout: 10
